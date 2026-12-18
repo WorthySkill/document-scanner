@@ -1,0 +1,5 @@
+numpy==2.5.3
+opencv-contrib-python==5.0.0.93
+pillow==13.0.0.post1
+pypdf==6.17.0
+pytesseract==0.3.13
